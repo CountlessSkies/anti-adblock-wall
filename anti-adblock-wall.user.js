@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anti AdBlock Wall
 // @namespace    anti-adblock-wall
-// @version      1.0.0
+// @version      1.1.0
 // @description  Hides anti-adblock overlays and unlocks pages, using per-site rules.
 // @match        *://*/*
 // @run-at       document-start
@@ -32,6 +32,14 @@
             path: /\/chapter-/,
             hide: ['#reader-notice.reader-notice'],
             unlock: { body: ['reader-locked'] },
+        },
+        {
+            // Bait-element check injects #siteNotice (window.SITE_NOTICE_HTML)
+            // and locks scrolling via body inline style; timers re-check it.
+            name: 'Hentai.yoga',
+            hosts: ['hentai.yoga'],
+            hide: ['#siteNotice'],
+            css: 'body { overflow: auto !important; }',
         },
 
         // Add new sites here, e.g.:
