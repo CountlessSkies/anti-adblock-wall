@@ -7,6 +7,9 @@
 // @run-at       document-start
 // @noframes
 // @grant        GM_addStyle
+// @homepageURL  https://github.com/CountlessSkies/anti-adblock-wall
+// @updateURL    https://raw.githubusercontent.com/CountlessSkies/anti-adblock-wall/main/anti-adblock-wall.user.js
+// @downloadURL  https://raw.githubusercontent.com/CountlessSkies/anti-adblock-wall/main/anti-adblock-wall.user.js
 // ==/UserScript==
 
 (() => {
